@@ -1,0 +1,148 @@
+== 6 and 7 triangles
+A n=3 side 3/2 F=3: 7 weighted points, total 7, 12 directions, key maxima [2, 2, 2], any tile 4, 3 tiles hold at most 6 of 7: NO COVERING
+A n=5 side 2/1 F=4: 3 weighted points, total 3, 12 directions, key maxima [0, 0, 0], any tile 1, 5 tiles hold at most 2 of 3: NO COVERING
+A n=6 side 7/3 F=14: 45 weighted points, total 225, 72 directions, key maxima [24, 46, 24, 46, 46, 24], any tile 52, 6 tiles hold at most 210 of 225: NO COVERING
+A n=6 side 7/3 F=14: 51 weighted points, total 315, 72 directions, key maxima [32, 66, 32, 66, 66, 32], any tile 78, 6 tiles hold at most 294 of 315: NO COVERING
+A n=7 side 5/2 F=10: 45 weighted points, total 117, 36 directions, key maxima [12, 19, 12, 19, 19, 12], any tile 23, 7 tiles hold at most 116 of 117: NO COVERING
+A covering n6: side 28/12, 6 unit tiles, 0 of 784 cells uncovered: COVERED
+A covering n7: side 20/8, 7 unit tiles, 0 of 400 cells uncovered: COVERED
+A n=6 side 2333/1000 F=14: 45 weighted points, total 225, 72 directions, key maxima [64, 69, 64, 69, 69, 64], any tile 69, 6 tiles hold at most 399 of 225: proves nothing
+A n=6 side 2333/1000 F=14: 51 weighted points, total 315, 72 directions, key maxima [80, 99, 80, 99, 99, 80], any tile 99, 6 tiles hold at most 537 of 315: proves nothing
+A n=7 side 2499/1000 F=10: 45 weighted points, total 117, 36 directions, key maxima [29, 30, 29, 30, 30, 29], any tile 35, 7 tiles hold at most 212 of 117: proves nothing
+A n=3 side 1499/1000 F=3: 7 weighted points, total 7, 12 directions, key maxima [5, 5, 5], any tile 5, 3 tiles hold at most 15 of 7: proves nothing
+A n=7 side 7/3 F=14: 45 weighted points, total 225, 72 directions, key maxima [24, 46, 24, 46, 46, 24], any tile 52, 7 tiles hold at most 262 of 225: proves nothing
+A n=8 side 5/2 F=10: 45 weighted points, total 117, 36 directions, key maxima [12, 19, 12, 19, 19, 12], any tile 23, 8 tiles hold at most 139 of 117: proves nothing
+A n=4 side 3/2 F=3: 7 weighted points, total 7, 12 directions, key maxima [2, 2, 2], any tile 4, 4 tiles hold at most 10 of 7: proves nothing
+TRIANGLES: ALL AS EXPECTED: 36 runs
+== known sizes: just below the known radius every type must have a certificate
+lists_a n 1 r0 57735/100000 rooted 1 Tutte 1 kept 1 classes 1 sum of orbits 1 OK
+lists_b n 1 r0 57735/100000 chains of at least 1 (side) 1 (corner) discs, rooted 1 (all sizes up to n checked) kept 1 classes 1 OK
+VERIFIED (certificates_a): all types for 1 discs have radius > 11547/20000 | 0 s
+VERIFIED (certificates_b): all types for 1 discs have radius > r0
+lists_a n 2 r0 49999/100000 rooted 3 Tutte 3 kept 0 classes 0 sum of orbits 0 OK
+lists_b n 2 r0 49999/100000 chains of at least 1 (side) 2 (corner) discs, rooted 3 (all sizes up to n checked) kept 0 classes 0 OK
+VERIFIED (certificates_a): all types for 2 discs have radius > 49999/100000 | 0 s
+VERIFIED (certificates_b): all types for 2 discs have radius > r0
+lists_a n 3 r0 28867/100000 rooted 13 Tutte 13 kept 1 classes 1 sum of orbits 1 OK
+lists_b n 3 r0 28867/100000 chains of at least 2 (side) 2 (corner) discs, rooted 13 (all sizes up to n checked) kept 1 classes 1 OK
+VERIFIED (certificates_a): all types for 3 discs have radius > 28867/100000 | 0 s
+VERIFIED (certificates_b): all types for 3 discs have radius > r0
+lists_a n 4 r0 267949/1000000 rooted 68 Tutte 68 kept 11 classes 5 sum of orbits 11 OK
+lists_b n 4 r0 267949/1000000 chains of at least 2 (side) 2 (corner) discs, rooted 68 (all sizes up to n checked) kept 11 classes 5 OK
+VERIFIED (certificates_a): all types for 4 discs have radius > 267949/1000000 | 0 s
+VERIFIED (certificates_b): all types for 4 discs have radius > r0
+lists_a n 5 r0 2499999/10000000 rooted 399 Tutte 399 kept 15 classes 4 sum of orbits 15 OK
+lists_b n 5 r0 2499999/10000000 chains of at least 2 (side) 3 (corner) discs, rooted 399 (all sizes up to n checked) kept 15 classes 4 OK
+VERIFIED (certificates_a): all types for 5 discs have radius > 2499999/10000000 | 0 s
+VERIFIED (certificates_b): all types for 5 discs have radius > r0
+lists_a n 6 r0 19245/100000 rooted 2530 Tutte 2530 kept 2 classes 2 sum of orbits 2 OK
+lists_b n 6 r0 19245/100000 chains of at least 3 (side) 3 (corner) discs, rooted 2530 (all sizes up to n checked) kept 2 classes 2 OK
+VERIFIED (certificates_a): all types for 6 discs have radius > 3849/20000 | 0 s
+VERIFIED (certificates_b): all types for 6 discs have radius > r0
+lists_a n 7 r0 185251/1000000 rooted 16965 Tutte 16965 kept 52 classes 16 sum of orbits 52 OK
+lists_b n 7 r0 185251/1000000 chains of at least 3 (side) 3 (corner) discs, rooted 16965 (all sizes up to n checked) kept 52 classes 16 OK
+VERIFIED (certificates_a): all types for 7 discs have radius > 185251/1000000 | 0 s
+VERIFIED (certificates_b): all types for 7 discs have radius > r0
+lists_a n 8 r0 176992/1000000 rooted 118668 Tutte 118668 kept 789 classes 156 sum of orbits 789 OK
+lists_b n 8 r0 176992/1000000 chains of at least 3 (side) 3 (corner) discs, rooted 118668 (all sizes up to n checked) kept 789 classes 156 OK
+VERIFIED (certificates_a): all types for 8 discs have radius > 5531/31250 | 0 s
+VERIFIED (certificates_b): all types for 8 discs have radius > r0
+lists_a n 9 r0 1666666/10000000 rooted 857956 Tutte 857956 kept 3962 classes 709 sum of orbits 3962 OK
+lists_b n 9 r0 1666666/10000000 chains of at least 3 (side) 4 (corner) discs, rooted 857956 (all sizes up to n checked) kept 3962 classes 709 OK
+VERIFIED (certificates_a): all types for 9 discs have radius > 833333/5000000 | 0 s
+VERIFIED (certificates_b): all types for 9 discs have radius > r0
+lists_a n 10 r0 1443375/10000000 rooted 6369883 Tutte 6369883 kept 74 classes 21 sum of orbits 74 OK
+lists_b n 10 r0 1443375/10000000 chains of at least 4 (side) 4 (corner) discs, rooted 6369883 (all sizes up to n checked) kept 74 classes 21 OK
+VERIFIED (certificates_a): all types for 10 discs have radius > 11547/80000 | 0 s
+VERIFIED (certificates_b): all types for 10 discs have radius > r0
+== 11 to 14 discs
+-- 11 discs
+lists_a n 11 r0 14106/100000 rooted 48336171 Tutte 48336171 kept 1611 classes 311 sum of orbits 1611 OK
+lists_b n 11 r0 14106/100000 chains of at least 4 (side) 4 (corner) discs, rooted 48336171 (all sizes up to n checked) kept 1611 classes 311 OK
+same as the stored list
+certificates_a n 11 types 311 sha256 9e1809645bcd7d61 | certificates for r0 310, for rlo 1, sha256 34d11c436dc503de | wrong 0, missing 0
+VERIFIED (certificates_a): all types for 11 discs have radius > 7053/50000 except 1 with radius > 1763180723212671707945192165138987261/12500000000000000000000000000000000000 | 0 s
+certificates_b n 11 types 311 certificates for r0 = 14106/100000: 310, wrong 0, missing 0 | 0 s
+VERIFIED (certificates_b): all types for 11 discs except line 307 have radius > r0
+certificates_c: 311 types in the list, 1 certificate lines, 1 checked, 1 valid for r > 0.1410544579...; types without a line: 310 [0, 1, 2]
+the type of the last step is line 307 of the list
+the type is line 307 of the list
+system of 91 equations: contraction factor <= 2.49e-11, one zero within 1e-30 of the decimals
+least multiplier > 0.000183; 44 rods with force, 3 points without force have room, 0 are exact contacts (Lemma 13); every disc is joined to a corner, except loose discs: []
+VERIFIED: val of the surviving type is exactly sqrt(R), R in 0.019896360081336065 +- 1e-30; the optimal centres are unique (loose discs excepted)
+the type is line 307 of the list
+system: 91 equations, 44 rods with force; ||I - Y J(box)|| <= 6.0e-27; |K(X) - x0| <= 6.0e-27 * 1e-30: exactly one zero within 1e-30 of the decimals
+least multiplier > 0.000182621; 3 points without force, least room 0.000411 (squared distance); 0 contacts by Lemma 13; loose discs []; every other disc joined to a corner
+sqrt(R) = 0.14105445785701373663561537321112 +- 7.1e-30;  meets [rlo, rhi] of the bounds file: True
+1/sqrt(R) = 7.08946044806109891782259394761
+SECOND PROGRAM: VERIFIED
+covering_a: 11 discs, largest distance 0.141054457857014 VERIFIED: r_11 <= 1410544578570137366356153732111189808801/10000000000000000000000000000000000000000
+11 discs, 226 points tested: r_11 < r+ strictly: radius r+ - 1.92e-45 is enough
+controls: r- in place of r+: fails, as it must; first centre moved by 10^-20: fails
+-- 12 discs
+12 discs: stored list of 4750 types (not made again in this quick run)
+certificates_a n 12 types 4750 sha256 ddede9487a463a08 | certificates for r0 4749, for rlo 1, sha256 7922c9a3f3583bee | wrong 0, missing 0
+VERIFIED (certificates_a): all types for 12 discs have radius > 13733/100000 except 1 with radius > 1373236156889236661990426014272076743959/10000000000000000000000000000000000000000 | 0 s
+certificates_b n 12 types 4750 certificates for r0 = 13733/100000: 4749, wrong 0, missing 0 | 0 s
+VERIFIED (certificates_b): all types for 12 discs except line 4603 have radius > r0
+certificates_c: 4750 types in the list, 1 certificate lines, 1 checked, 1 valid for r > 0.1373236157...; types without a line: 4749 [0, 1, 2]
+the type of the last step is line 4603 of the list
+the type is line 4603 of the list
+system of 75 equations: contraction factor <= 1.91e-11, one zero within 1e-30 of the decimals
+least multiplier > 0.003430; 34 rods with force, 7 points without force have room, 2 are exact contacts (Lemma 13); every disc is joined to a corner, except loose discs: [14]
+VERIFIED: val of the surviving type is exactly sqrt(R), R in 0.018857775425879204 +- 1e-30; the optimal centres are unique (loose discs excepted)
+the type is line 4603 of the list
+system: 75 equations, 34 rods with force; ||I - Y J(box)|| <= 2.52e-27; |K(X) - x0| <= 2.52e-27 * 1e-30: exactly one zero within 1e-30 of the decimals
+least multiplier > 0.00342954; 7 points without force, least room 0.00025 (squared distance); 2 contacts by Lemma 13; loose discs [14]; every other disc joined to a corner
+sqrt(R) = 0.13732361568892366619904260142721 +- 7.3e-30;  meets [rlo, rhi] of the bounds file: True
+1/sqrt(R) = 7.28206867393645697164683233404
+SECOND PROGRAM: VERIFIED
+covering_a: 12 discs, largest distance 0.137323615688924 VERIFIED: r_12 <= 34330903922230916549760650356801918599/250000000000000000000000000000000000000
+12 discs, 277 points tested: r_12 < r+ strictly: radius r+ - 1.37e-41 is enough
+controls: r- in place of r+: fails, as it must; first centre moved by 10^-20: fails
+-- 13 discs
+13 discs: stored list of 66661 types (not made again in this quick run)
+certificates_a n 13 types 66661 sha256 e6852296c9f98543 | certificates for r0 66660, for rlo 1, sha256 0e06b4c77622f683 | wrong 0, missing 0
+VERIFIED (certificates_a): all types for 13 discs have radius > 13267/100000 except 1 with radius > 663321928882544175796922266436233637551/5000000000000000000000000000000000000000 | 3 s
+certificates_b n 13 types 66661 certificates for r0 = 13267/100000: 66660, wrong 0, missing 0 | 3 s
+VERIFIED (certificates_b): all types for 13 discs except line 64866 have radius > r0
+certificates_c: 66661 types in the list, 1 certificate lines, 1 checked, 1 valid for r > 0.1326643858...; types without a line: 66660 [0, 1, 2]
+the type of the last step is line 64866 of the list
+the type is line 64866 of the list
+system of 103 equations: contraction factor <= 2.96e-11, one zero within 1e-30 of the decimals
+least multiplier > 0.000143; 49 rods with force, 5 points without force have room, 0 are exact contacts (Lemma 13); every disc is joined to a corner, except loose discs: []
+VERIFIED: val of the surviving type is exactly sqrt(R), R in 0.01759983925345836 +- 1e-30; the optimal centres are unique (loose discs excepted)
+the type is line 64866 of the list
+system: 103 equations, 49 rods with force; ||I - Y J(box)|| <= 6.71e-27; |K(X) - x0| <= 6.71e-27 * 1e-30: exactly one zero within 1e-30 of the decimals
+least multiplier > 0.000143487; 5 points without force, least room 0.000488 (squared distance); 0 contacts by Lemma 13; loose discs []; every other disc joined to a corner
+sqrt(R) = 0.13266438577650883515938445328725 +- 7.5e-30;  meets [rlo, rhi] of the bounds file: True
+1/sqrt(R) = 7.53781803719828570638428313146
+SECOND PROGRAM: VERIFIED
+covering_a: 13 discs, largest distance 0.132664385776509 VERIFIED: r_13 <= 1326643857765088351593844532872467275103/10000000000000000000000000000000000000000
+13 discs, 346 points tested: r_13 < r+ strictly: radius r+ - 3.59e-42 is enough
+controls: r- in place of r+: fails, as it must; first centre moved by 10^-20: fails
+-- 14 discs
+14 discs: stored list of 865543 types (not made again in this quick run)
+make_certificates n 14 r0 0.12752 types 0 to 865543 step 1: closed 865542 (least bound at early stop 0.127520005, not a value) left 1
+certificates_a n 14 types 865543 sha256 7cfbea891deac619 | certificates for r0 865542, for rlo 1, sha256 48db405764b366af | wrong 0, missing 0
+VERIFIED (certificates_a): all types for 14 discs have radius > 797/6250 except 1 with radius > 637581931999300322187162231924273632769/5000000000000000000000000000000000000000 | 30 s
+certificates_b n 14 types 865543 certificates for r0 = 12752/100000: 865542, wrong 0, missing 0 | 34 s
+VERIFIED (certificates_b): all types for 14 discs except line 821740 have radius > r0
+certificates_c: 865543 types in the list, 1 certificate lines, 1 checked, 1 valid for r > 0.1275163864...; types without a line: 865542 [0, 1, 2]
+the type of the last step is line 821740 of the list
+the type is line 821740 of the list
+system of 103 equations: contraction factor <= 2.86e-11, one zero within 1e-30 of the decimals
+least multiplier > 0.002115; 49 rods with force, 7 points without force have room, 0 are exact contacts (Lemma 13); every disc is joined to a corner, except loose discs: [15]
+VERIFIED: val of the surviving type is exactly sqrt(R), R in 0.016260428800478417 +- 1e-30; the optimal centres are unique (loose discs excepted)
+the type is line 821740 of the list
+system: 103 equations, 49 rods with force; ||I - Y J(box)|| <= 4.25e-27; |K(X) - x0| <= 4.25e-27 * 1e-30: exactly one zero within 1e-30 of the decimals
+least multiplier > 0.00211507; 7 points without force, least room 0.000685 (squared distance); 0 contacts by Lemma 13; loose discs [15]; every other disc joined to a corner
+sqrt(R) = 0.12751638639986006443743244638485 +- 7.8e-30;  meets [rlo, rhi] of the bounds file: True
+1/sqrt(R) = 7.84212937829217996712522003904
+SECOND PROGRAM: VERIFIED
+covering_a: 14 discs, largest distance 0.127516386399860 VERIFIED: r_14 <= 1275163863998600644374324463848547265539/10000000000000000000000000000000000000000
+14 discs, 422 points tested: r_14 < r+ strictly: radius r+ - 1.24e-41 is enough
+controls: r- in place of r+: fails, as it must; first centre moved by 10^-20: fails
+== damaged files
+DAMAGED FILES: ALL AS EXPECTED
+VERIFY: ALL OK

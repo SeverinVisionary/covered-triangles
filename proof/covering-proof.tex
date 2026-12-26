@@ -1,0 +1,424 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\T}{\mathcal T}
+\newcommand{\val}{\operatorname{val}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\input{figures}
+\title{How Big a Triangle Can You Cover? The Complete Proof}
+\author{Hanyu Yang}
+\date{}
+\begin{document}
+\maketitle
+
+This is the complete proof for the paper ``How Big a Triangle Can You Cover? Exact Answers for 6 and 7 Triangles and for 11 to 14 Discs''. The paper has the history, the credits and an outline. This document can be read without it.
+
+All triangles in this text are equilateral and contain their boundary unless we say otherwise.
+
+\begin{theorem}\label{thm:tri}
+The largest triangle that six unit triangles can cover has side $7/3$. The largest triangle that seven unit triangles can cover has side $5/2$.
+\end{theorem}
+
+\begin{figure}[!ht]
+\centering
+\vspace*{-5mm}
+\input{teaser}
+\vspace*{-1mm}
+\caption{The best coverings by six and by seven unit triangles, found by Cantrell and by Friedman~\cite{FriT}, and by thirteen unit discs, found by Nurmela; (c) is drawn smaller. New is the proof that they are best, even if the triangles may be turned. The same is proved for 11, 12 and 14 discs. The heavy line is the covered triangle, and darker regions are covered more than once. In (a) and (b) the tiles that point down are orange, in (c) the dots are the centres.}\label{fig:tri}
+\end{figure}
+
+For discs, we scale the picture so that the big triangle $T$ has side~1, and write $r_n$ for the least radius such that $n$ discs of that radius cover~$T$. (It exists: we may move each centre outside $T$ to the nearest point of~$T$, and $T$ is compact.) The largest triangle that $n$ unit discs cover then has side $1/r_n$.
+
+\begin{table}[ht]
+\centering
+\setlength{\tabcolsep}{4pt}\small
+\begin{tabular}{@{}rlll@{}}
+\toprule
+$n$ & largest side known & & \\
+\midrule
+1, 2, 3 & $\sqrt3$,\ \ 2,\ \ $2\sqrt3$ & exact & see~\cite{MSHGT}\\
+4, 5, 6 & $2+\sqrt3$,\ \ 4,\ \ $3\sqrt3$ & exact & Melissen~\cite{Mel}\\
+7, 8 & 5.398...,\ \ 5.649... & conjectured in~\cite{MSHGT} & unverified proofs in~\cite{Fis}\\
+9 & 6 & exact & Melissen et al.~\cite{MSHGT}\\
+10 & $4\sqrt3=6.928...$ & exact & Melissen~\cite{MelT}, second proof in~\cite{MSHGT}\\
+11, 12, 14 & 7.089...,\ \ 7.282...,\ \ 7.842... & conjectured in~\cite{MSHGT} & proved here\\
+13 & 7.537... & found by Nurmela~\cite{Nur}, see~\cite{FriC} & proved here\\
+\bottomrule
+\end{tabular}
+\caption{The largest triangle covered by $n$ unit discs.}\label{tab:known}
+\end{table}
+
+\begin{theorem}\label{thm:disc}
+For $n=11,12,13,14$ let $r_n$ be the least radius of $n$ equal discs that cover a triangle of side~$1$. Then $n$ unit discs cover a triangle of side $1/r_n$ and none that is larger, and
+\begin{align*}
+r_{11}&=0.141054457857013736635615373211\dots, & 1/r_{11}&=7.08946044806109891782\dots,\\
+r_{12}&=0.137323615688923666199042601427\dots, & 1/r_{12}&=7.28206867393645697164\dots,\\
+r_{13}&=0.132664385776508835159384453287\dots, & 1/r_{13}&=7.53781803719828570638\dots,\\
+r_{14}&=0.127516386399860064437432446384\dots, & 1/r_{14}&=7.84212937829217996712\dots.
+\end{align*}
+The decimals are truncated, not rounded. For $n=11$ and $n=13$ the covering of the triangle by $n$ discs of radius $r_n$ is unique up to the symmetries of the triangle. For $n=12$ and $n=14$ all discs but one are fixed up to these symmetries, and the last one can be moved to any point of a small region.
+\end{theorem}
+
+\begin{figure}[t]
+\centering
+\figdisc
+\caption{The best coverings by 11, 12, 13 and 14 discs. The dots are the centres. A dashed disc can move a little.}\label{fig:disc}
+\end{figure}
+
+\section{Triangles}\label{sec:tri}
+
+A \emph{tile} is a triangle of side~1, in any position and turned by any angle. Let $T(s)$ be a triangle of side~$s$. Write $(n,s_0)$ for $(6,7/3)$ or $(7,5/2)$. We show in this section that $n$ tiles never cover $T(s)$ for $s>s_0$. Figure~\ref{fig:tri} shows coverings for $s=s_0$; the coordinates are at the end of the section. Together this proves Theorem~\ref{thm:tri}.
+
+\begin{lemma}\label{lem:shrink}
+If $n$ tiles cover $T(s)$ for some $s>s_0$, then $n$ open unit triangles cover $T(s_0)$.
+\end{lemma}
+\begin{proof}
+Shrink the plane by the factor $s_0/s<1$. Then $T(s)$ becomes $T(s_0)$, and each tile becomes a closed triangle of side $s_0/s$. It lies in the open unit triangle with the same centre and the same directions of sides.
+\end{proof}
+
+It is therefore enough to find a finite set of points in $T(s_0)$ that $n$ open unit triangles cannot cover. Let $u$ and $v$ be unit vectors at an angle of $60^\circ$, and let $T(s_0)$ have the corners $0$, $s_0u$, $s_0v$. Put $F=14$ for $n=6$ and $F=10$ for $n=7$. The points
+\[
+P(i,j)=\tfrac{s_0}{F}(iu+jv),\qquad i,j\ge0,\ i+j\le F,
+\]
+form a triangular grid. Table~\ref{tab:weights} gives weights to some of them. Six points play a special role: the corners of $T(s_0)$ and the midpoints of its sides. We call them \emph{key points}. They have no weight in Table~\ref{tab:weights}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}c@{\qquad\qquad}c@{}}
+\begin{tabular}[t]{lc@{\qquad}lc}
+\multicolumn{4}{c}{$n=6$, $F=14$, total weight 225}\\
+\toprule
+$i,j,k$ & weight & $i,j,k$ & weight\\
+\midrule
+0, 2, 12 & 6 & 3, 3, 8 & 2\\
+0, 3, 11 & 6 & 3, 4, 7 & 2\\
+0, 6, 8 & 9 & 4, 4, 6 & 4\\
+1, 5, 8 & 6 & 4, 5, 5 & 3\\
+2, 4, 8 & 4\\
+\bottomrule
+\end{tabular}&
+\begin{tabular}[t]{lc@{\qquad}lc}
+\multicolumn{4}{c}{$n=7$, $F=10$, total weight 117}\\
+\toprule
+$i,j,k$ & weight & $i,j,k$ & weight\\
+\midrule
+0, 1, 9 & 3 & 2, 2, 6 & 3\\
+0, 2, 8 & 3 & 2, 3, 5 & 2\\
+0, 4, 6 & 4 & 2, 4, 4 & 3\\
+1, 3, 6 & 3 & 3, 3, 4 & 1\\
+1, 4, 5 & 1\\
+\bottomrule
+\end{tabular}
+\end{tabular}
+\caption{The weights. A row $i,j,k$ with $i+j+k=F$ stands for the point $P(i,j)$ and all points that arise by permuting $i,j,k$; each of them has the given weight.}\label{tab:weights}
+\end{table}
+
+\begin{lemma}\label{lem:key}
+An open unit triangle contains at most one key point.
+\end{lemma}
+\begin{proof}
+Any two key points are at least $s_0/2\ge7/6$ apart, and two points of an open unit triangle are less than $1$ apart.
+\end{proof}
+
+Soifer~\cite{Soi} used these six points to show that six triangles are needed as soon as the side is larger than~2. The lemma also helps with weights. For an open unit triangle $U$ let $w(U)$ be the sum of the weights in~$U$. For a key point $k$ let $M(k)$ be the largest $w(U)$ among all $U$ that contain~$k$, and let $M$ be the largest $w(U)$ among all~$U$.
+
+\begin{lemma}\label{lem:count}
+If $n$ open unit triangles cover all key points and all points with positive weight, then the total weight is at most $\sum_kM(k)+(n-6)M$.
+\end{lemma}
+\begin{proof}
+Each key point lies in one of the open triangles, and by Lemma~\ref{lem:key} the six key points need six different ones. These hold at most $M(k)$ each, and the other $n-6$ at most $M$ each. Every weighted point is counted at least once.
+\end{proof}
+
+To find $M(k)$ and $M$ we must look at all positions and all angles. For an angle $\theta$ let $n_1,n_2,n_3$ be the outward unit normals of the sides of an equilateral triangle turned by~$\theta$. They add up to~0. For a finite set $S$ of points, not empty, put
+\[
+L(\theta)=\frac2{\sqrt3}\sum_{k=1}^3\max_{p\in S}\ip p{n_k}.
+\]
+
+\begin{lemma}\label{lem:fit}
+The set $S$ lies in an open unit triangle turned by $\theta$ if and only if $L(\theta)<1$.
+\end{lemma}
+\begin{proof}
+The set $\{x:\ip x{n_k}<c_k\text{ for }k=1,2,3\}$ is not empty exactly when $c_1+c_2+c_3>0$. Then it is an open triangle with height $c_1+c_2+c_3$, because the distances from an inner point to the three sides add up to the height and $n_1+n_2+n_3=0$. Its side is $2/\sqrt3$ times the height. If $S$ lies in it and the side is~1, then $\max_{p\in S}\ip p{n_k}<c_k$ for each $k$, and $L(\theta)<1$. If $L(\theta)<1$, raise the three maxima by equal amounts until the side is~1.
+\end{proof}
+
+\begin{lemma}\label{lem:turn}
+Let $S$ have at least two points. If $S$ lies in an open unit triangle, then it lies in one that has a side parallel to $p-q$ for two different points $p,q$ of~$S$.
+\end{lemma}
+\begin{proof}
+The function $L$ is continuous and has period $120^\circ$. It is positive: for each $q$ in $S$ we have $\sum_k\max_{p\in S}\ip p{n_k}\ge\ip q{n_1+n_2+n_3}=0$, and equality for all $q$ would mean that every point of $S$ attains all three maxima, which is impossible for two different points.
+
+Call $\theta$ a \emph{switch} if for some $k$ two different points $p,q$ of $S$ attain $\max\ip\cdot{n_k}$. Then $p-q$ is orthogonal to $n_k$, that is, parallel to a side. There are finitely many switches in a period. Between two neighbouring switches the points that attain the maxima do not change, so $L(\theta)=A\cos(\theta-\varphi)$ there, with constants $A$ and~$\varphi$. As $L>0$, we get $L''=-L<0$, so $L$ is strictly concave between neighbouring switches, and its least value on the closed interval is attained at an end. There is at least one switch, because otherwise $L$ would be one function $A\cos(\theta-\varphi)$ for all $\theta$, and that is not positive everywhere. So the minimum of $L$ over all angles is attained at a switch~$\theta^*$. If $S$ lies in an open unit triangle turned by~$\theta$, then $L(\theta^*)\le L(\theta)<1$, and Lemma~\ref{lem:fit} gives the triangle turned by~$\theta^*$.
+\end{proof}
+
+Now let $P$ be the set of the key points and the weighted points, let $U$ be an open unit triangle, and let $S=U\cap P$. By Lemma~\ref{lem:turn} the set $S$ lies in an open unit triangle $U'$ that has a side parallel to the difference of two points of~$P$ (if $S$ has at most one point, this is clear). Then $w(U')\ge w(U)$, and $U'$ contains the same key point, if any. So $M(k)$ and $M$ are attained at one of finitely many angles. For each of these angles there are only finitely many sets to look at, namely the sets $\{p\in P:\ip p{n_k}\le a_k,\ k=1,2,3\}$ where each $a_k$ is a value of $\ip\cdot{n_k}$ on~$P$ and the numbers $a_k$ are such that the triangle they describe is smaller than a unit triangle. The difference of two points gives two angles, because each side has the triangle on one side of it; both are tried.
+
+All of this can be done in integer arithmetic. Let $d=pu+qv$ with coprime integers $p,q$ be a direction in the grid, and $N=p^2+pq+q^2$ its squared length. For the point $iu+jv$ let $f_1=pj-qi$, and let $f_2,f_3$ be the same expression for $d$ turned by $120^\circ$ and $240^\circ$. Then $f_1+f_2+f_3=0$, and $f_1$ is $\frac{2}{\sqrt3}\sqrt N$ times the signed distance of the point from the line through $0$ with direction $d$, in grid steps. The triangle $f_1\ge a_1$, $f_2\ge a_2$, $f_3\ge a_3$ has side $K/\sqrt N$ grid steps, where $K=-(a_1+a_2+a_3)$, that is, side $Ks_0/(F\sqrt N)$. So points of the grid fit into an open unit triangle with this direction if and only if
+\[
+K^2s_0^2<NF^2,\qquad a_k=\min f_k .
+\]
+
+Table~\ref{tab:maxima} shows what comes out. In both cases the total weight is larger than $n$ open unit triangles can hold, by Lemma~\ref{lem:count}. With Lemma~\ref{lem:shrink} this proves that $n$ tiles do not cover $T(s)$ for any $s>s_0$. For $n=6$ the public files contain a second table, with total weight 315, of which six open unit triangles hold at most~294. For $n=7$ the two numbers, 116 and~117, differ only by~1.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{cccccc}
+\toprule
+$n$ & total weight & $M(\text{corner})$ & $M(\text{midpoint})$ & $M$ & $n$ of them hold at most\\
+\midrule
+6 & 225 & 24 & 46 & 52 & $3\cdot24+3\cdot46=210$\\
+7 & 117 & 12 & 19 & 23 & $3\cdot12+3\cdot19+23=116$\\
+\bottomrule
+\end{tabular}
+\caption{The largest weights in an open unit triangle.}\label{tab:maxima}
+\end{table}
+
+\paragraph{The coverings.} Write $(x,y)$ for $xu+yv$, so that $T(s_0)$ is given by $x,y\ge0$ and $x+y\le s_0$. The \emph{upright} tile at $(a,b)$ has the corners $(a,b)$, $(a+1,b)$, $(a,b+1)$, and the \emph{turned} tile at $(a,b)$ has the corners $(a,b)$, $(a-1,b)$, $(a,b-1)$. The coverings in Figure~\ref{fig:tri} are:
+\begin{itemize}[nosep]
+\item side $7/3$: upright tiles at $(0,0)$, $(\frac43,0)$, $(0,\frac43)$, $(\frac23,\frac23)$, turned tiles at $(\frac23,\frac43)$, $(\frac43,\frac23)$;
+\item side $5/2$: upright tiles at $(0,0)$, $(\frac32,0)$, $(0,\frac32)$, $(\frac12,0)$, $(\frac12,1)$, turned tiles at $(\frac12,\frac32)$, $(\frac32,1)$.
+\end{itemize}
+All sides lie on the lines of a triangular grid with step $\frac1{12}$ or $\frac18$, so it is enough to see that each small triangle of this grid lies in a tile. This is easy to follow in the picture. One program confirms it for each of the $28^2$ and $20^2$ small triangles; a second one cuts the tiles out of $T(s_0)$ and finds that nothing remains.\qed
+
+\section{Discs: layouts and forces}\label{sec:disc}
+
+From now on $T$ is the closed triangle with the corners $P_0=(0,0)$, $P_1=(1,0)$, $P_2=(\frac12,\frac{\sqrt3}2)$. Let $A$, $B$, $C$ be the lines through $P_0P_1$, $P_0P_2$ and $P_1P_2$. All discs are closed.
+
+\subsection{Types}
+
+A \emph{type} for $n\ge1$ discs is a triangulation $\T$ of the sphere with $n+3$ vertices, without loops and double edges, in which the three vertices of one face are called $A$, $B$, $C$. The other $n$ vertices are called \emph{discs}. The face $ABC$ is the \emph{outer face}, the other $2n+1$ faces are the \emph{inner faces}. Exactly one inner face contains the edge $AB$, one $BC$ and one $CA$; these are the \emph{corner faces}. An inner face never contains all three of $A,B,C$.
+
+A \emph{realisation} of $\T$ with radius $r$ consists of a point $c_i$ of the plane for each disc $i$ and a point $w_f$ for each inner face $f$ such that
+\begin{enumerate}[label=(R\arabic*),nosep]
+\item $|w_f-c_i|\le r$ for every disc $i$ in $f$;
+\item if $f$ contains exactly one of $A,B,C$, then $w_f$ lies on that line;
+\item if $f$ contains two of $A,B,C$, then $w_f$ is the corner of $T$ where they meet.
+\end{enumerate}
+We call a pair $(f,i)$ as in (R1) a \emph{cable}; think of a cable of length at most $r$ between $w_f$ and $c_i$. Let $\val(\T)$ be the least $r$ for which a realisation exists. The conditions are convex in the points $c_i,w_f$, so this is a convex minimum problem. The next lemma shows that the minimum is attained.
+
+\begin{lemma}\label{lem:path}
+In every type, each disc is joined to each of the three corner faces by a path of cables.
+\end{lemma}
+\begin{proof}
+Two discs that are neighbours in $\T$ lie in a common face, and it has a cable to each of them. So it is enough to show that a connected component $Z$ of the graph of the discs (with the edges of~$\T$ between discs) has a disc in each corner face. Take the set of all faces that contain a disc of~$Z$, and consider the edges that lie in exactly one face of this set. Such an edge has no end in $Z$, because then both of its faces would be in the set. It has no other disc as an end either: that disc would lie in a face with a disc of $Z$, so it would be a neighbour of it and belong to~$Z$. So the edge is $AB$, $BC$ or~$CA$.
+
+These edges form the boundary, modulo~2, of a set of faces that is not empty and does not contain the outer face. As the sphere is connected, the boundary is not empty. A boundary has an even number of edges at each vertex, and the only non-empty set of edges of the triangle $ABC$ with this property contains all three. So each of $AB$, $BC$, $CA$ lies in a face of the set, and this face is the corner face.
+\end{proof}
+
+So in a realisation with radius $r$ all points $c_i$ and $w_f$ are at distance at most $mr$ from the corners of~$T$, where $m$ is the number of cables. Hence the realisations with radius at most a given number form a compact set, and the least radius is attained.
+
+\begin{lemma}\label{lem:type}
+Let $n$ discs of radius $r$ cover $T$, and let $\rho>r$. Then some type for $n$ discs has a realisation with radius~$\rho$ in which each $c_i$ is at distance less than $\rho-r$ from one of the given centres.
+\end{lemma}
+\begin{proof}
+Move the centres by less than $\rho-r$, so that the discs of radius $\rho$ around the new centres still cover~$T$, and so that the new centres $c_1,\dots,c_n$ are in general position in this sense: they are different; no three are on a line, no four on a circle; the centre of the circle through any three of them is on none of the lines $A,B,C$; and the perpendicular bisector of any two contains no corner of~$T$ and is not one of the lines $A,B,C$. Each condition excludes a set of measure~0, and there are finitely many.
+
+Let $V_i$ be the Voronoi cell of $c_i$ in $T$, the set of points of $T$ for which $c_i$ is a nearest centre. It is a convex polygon or empty. Every point of $T$ is in one of the discs, so $V_i$ lies in the disc of radius $\rho$ around~$c_i$. By general position, a point of $T$ is of one of these kinds:
+\begin{itemize}[nosep]
+\item a corner of $T$, with exactly one nearest centre;
+\item another point on a side, with one nearest centre, or with two whose bisector crosses the side there;
+\item a point inside $T$, with one nearest centre, or two, or exactly three; in the last case it is the centre of the circle through them, and three pieces of bisectors meet there.
+\end{itemize}
+In each case every nearest centre is the only nearest centre of some points close by. So a set $V_i$ that is not empty has interior points. Drop the centres with empty $V_i$, and let $m\ge1$ be the number of the others. Their cells $V_i$ cover $T$, and their interiors are disjoint.
+
+Add a point $\infty$ to the plane to get a sphere. Three disjoint rays from the corners of $T$ to $\infty$ divide the outside of $T$ into three regions; name each of them $A$, $B$ or $C$ after the side of $T$ that it touches. Now the sphere is divided into $m+3$ closed discs, the cells and the three regions. By the list above, at each corner of this division exactly three of them meet; at $\infty$ these are the three regions, and at a corner of $T$ two regions and one cell.
+
+We claim that any two of the $m+3$ parts have nothing or exactly one edge of the division in common. For two regions this edge is a ray. A cell $V_i$ and a region meet in $V_i\cap X$ for a side $X$ of $T$. This set is convex, it is not a single point by the list, and no inner point of this segment belongs to another cell. Two cells $V_i$, $V_j$ meet in a convex subset of the bisector of $c_i$ and~$c_j$. It is not a single point, since at a common point the two cells share an edge by the list. Let $x$ be a point of this segment that is not an end. Then $x$ is inside $T$, because the bisector is not a side line. If $x$ also belonged to a third cell $V_k$, then $x$ would be the centre of the circle through $c_i,c_j,c_k$. The points of the bisector of $c_i,c_j$ close to $x$ that are not nearer to $c_k$ form a half-line that begins at~$x$, because the three centres are not on a line. So $x$ would be an end of the segment. This proves the claim.
+
+So the dual of the division is a triangulation of the sphere without loops and double edges: it has a vertex for each part, an edge for each common edge of two parts, and a face for each corner of the division. The corner $\infty$ gives the face $ABC$. For an inner face $f$ let $w_f$ be the corner of the division to which it belongs. Then (R1) holds because $w_f$ lies in $V_i$ for each disc $i$ of $f$, and (R2), (R3) hold by construction. This is a realisation with radius $\rho$ of a type for $m\le n$ discs.
+
+If $m<n$, we add discs that do nothing. Take an inner face $f$. It contains a disc~$i$. Put a new vertex $z$ into $f$, join it to the three vertices of $f$, and let $c_z=c_i$. Give the point $w_f$ to the three new faces. Each of them contains only such lines among $A,B,C$ as $f$ does, so the conditions hold. The outer face is still a face. Repeat this until there are $n$ discs.
+\end{proof}
+
+\begin{lemma}\label{lem:cover}
+If a type for $n$ discs has a realisation with radius $r$, then the $n$ discs with centres $c_i$ and radius $r$ cover~$T$.
+\end{lemma}
+\begin{proof}
+Consider the division of the sphere that is dual to $\T$, with one closed cell for each vertex and one corner for each face. Remove the open cells of $A,B,C$, the corner of the outer face and the open edges at that corner. The union $K$ of the closed cells of the $n$ discs remains. What we removed is an open disc. Going once around it, we run along the cells $A$, $B$, $C$ in turn. We pass exactly the corners that belong to inner faces with one or two of $A,B,C$, each of them once. So our way is a simple closed curve $\gamma$, it passes the corners belonging to the three corner faces, and $K$ is a closed disc with the boundary~$\gamma$.
+
+Define a continuous map $\Phi$ from $K$ to the plane. A corner goes to its point $w_f$; an edge goes linearly to the segment between the images of its ends; the cell of disc $i$ is a cone over its boundary, its middle point goes to $c_i$, and $\Phi$ is linear on each ray from the middle point. The boundary of this cell goes to segments between points $w_f$ with $|w_f-c_i|\le r$. Discs are convex, so $\Phi$ maps the cell into the disc of radius $r$ around~$c_i$.
+
+The part of $\gamma$ along the cell $A$ runs from one corner face at $A$ to the other, through corners whose faces contain~$A$. By (R2) and (R3) its image lies on the line $A$ and runs from one end of the side to the other. It can be deformed on this line, with fixed ends, to the direct path along the side. The same holds for $B$ and~$C$. The three lines do not meet the interior of $T$. So for each point $x$ inside $T$ the curve $\Phi\circ\gamma$ has winding number $\pm1$ around~$x$. If $x$ were not in $\Phi(K)$, then $\Phi$ would extend $\Phi\circ\gamma$ to a map from the disc $K$ to the plane without~$x$, and the winding number would be~0. So $x$ is in $\Phi(K)$, that is, in one of the $n$ discs. Their union is closed, so it contains all of~$T$.
+\end{proof}
+
+\begin{proposition}\label{prop:min}
+The number $r_n$ is the least value $\val(\T)$ among all types $\T$ for $n$ discs.
+\end{proposition}
+\begin{proof}
+Lemma~\ref{lem:cover} gives $r_n\le\val(\T)$ for each type. For each $\rho>r_n$, Lemma~\ref{lem:type} gives a type with $\val(\T)\le\rho$. There are finitely many types, so one of them has $\val(\T)\le\rho$ for all $\rho>r_n$.
+\end{proof}
+
+\subsection{Lower bounds for one type}
+
+Imagine that each cable $(f,i)$ carries a force $y_{f,i}$, a vector in the plane.
+
+\begin{lemma}\label{lem:force}
+Let $y_{f,i}$ be a vector for each cable, with these properties:
+\begin{enumerate}[label=(\alph*),nosep]
+\item for each disc $i$ the sum of the $y_{f,i}$ over the faces $f$ is $0$;
+\item for each face $f$ with three discs the sum $Y_f$ of the $y_{f,i}$ over the discs $i$ is $0$;
+\item for each face $f$ with exactly one of $A,B,C$ the sum $Y_f$ is orthogonal to that line.
+\end{enumerate}
+For a corner face $f$ let $b_f$ be its corner, and for a face as in \emph{(c)} let $b_f$ be any point of its line. Then every realisation with radius $r$ satisfies
+\[
+\sum_f\ip{Y_f}{b_f}\le r\sum_{(f,i)}|y_{f,i}|,
+\]
+where faces with three discs are left out on the left side.
+\end{lemma}
+\begin{proof}
+By (R1), $\sum\ip{y_{f,i}}{w_f-c_i}\le r\sum|y_{f,i}|$. On the left side the centres cancel by~(a). What remains is $\sum_f\ip{Y_f}{w_f}$. A face with three discs contributes $0$ by~(b). For a face as in (c) we have $\ip{Y_f}{w_f}=\ip{Y_f}{b_f}$, since $w_f-b_f$ lies along the line. For a corner face $w_f=b_f$.
+\end{proof}
+
+A list of vectors with these properties is a \emph{certificate}. In the basis $e_1=(1,0)$, $e_2=(\frac12,\frac{\sqrt3}2)$ our certificates have integer coordinates. For $x=ae_1+be_2$ we have $|x|^2=a^2+ab+b^2$, all scalar products of the vectors $e_1,e_2$ are rational, and if we replace each $|y_{f,i}|$ by the least integer that is not smaller, then the check needs only integer arithmetic. If the left side is larger than $r_0$ times the sum on the right side, then $\val(\T)>r_0$.
+
+Many types can be excluded without forces.
+
+\begin{lemma}\label{lem:dist}
+If a path of $m$ cables joins two different corner faces, then $\val(\T)\ge\frac1m$. If a path of $m$ cables joins a corner face to a face that contains the opposite side, then $\val(\T)\ge\frac{\sqrt3}{2m}$.
+\end{lemma}
+\begin{proof}
+The points at the ends of the path are at distance at least $1$, or at least $\frac{\sqrt3}2$, and each cable has length at most~$r$.
+\end{proof}
+
+\subsection{The list of types}
+
+Two types are regarded as the same if an isomorphism of the triangulations respects the names $A$, $B$, $C$. By Tutte's theorem~\cite{Tut} the number of types for $n$ discs is
+\[
+t_n=\frac{2\,(4n+1)!}{(n+1)!\,(3n+2)!}.
+\]
+Tutte counts triangulations with $n+3$ vertices of an oriented sphere with one marked directed edge. Call the marked edge $AB$, and let $C$ be the third corner of the face on its left. This gives a bijection to our types, because a type has exactly one orientation in which $A,B,C$ run anticlockwise around the outer face.
+
+Our programs build types from the outside. An unfinished piece is a set of faces together with some \emph{holes}; a hole is bounded by a cycle of vertices. At the start there is only the outer face, and one hole. In each step a fixed rule picks an edge of a hole, and the missing face at this edge is added. Its third vertex is a new vertex, or a vertex of the same hole; in the second case the hole is split. An edge that exists already is never added again. A hole bounded by three vertices can be closed by a face.
+
+\begin{lemma}\label{lem:list}
+Such a program meets each type at most once. If it meets $t_n$ types for $n$ discs, then it meets all of them.
+\end{lemma}
+\begin{proof}
+The hole and the edge are determined by the unfinished piece. In a given type the third vertex of the missing face is determined, and with it the step that the program must take. New vertices are numbered when they appear. So the program can reach a given type in only one way. Every finished piece is a type: in each step the faces and the holes together form a sphere, and no edge is added twice. The second statement follows from Tutte's theorem.
+\end{proof}
+
+A computer does not have to store the billions of types that Lemma~\ref{lem:dist} excludes. The types that are left are written down as words. We visit the inner faces in a fixed order: keep a queue of edges, at first $AB$, $AC$, $BC$. Take the next edge $xy$. If both of its faces are known, skip it. Otherwise let $z$ be the third vertex of the unknown face, give $z$ the next free number if it has none, write down the number of~$z$, and append the edges $xz$, $yz$ to the queue. The type can be read back from its word. Exchanging the names $A,B,C$ gives up to six words of types with the same value, and only the least of them is kept.
+
+\subsection{The exact value}\label{sec:exact}
+
+For each $n$ all types but one, up to the names of the sides, turn out to have a value above some $r_0$, and the last one has a smaller value. The next lemma identifies this value.
+
+\begin{lemma}\label{lem:exact}
+Let a realisation of a type $\T$ be given, and numbers $\mu_{f,i}\ge0$ with sum~$1$, such that $|w_f-c_i|^2\le R$ for all cables, with equality whenever $\mu_{f,i}>0$, and such that the vectors $y_{f,i}=\mu_{f,i}(w_f-c_i)$ satisfy \emph{(a)}, \emph{(b)}, \emph{(c)} of Lemma~\ref{lem:force}. Then $\val(\T)=\sqrt R$. Moreover, each disc that is joined to a corner face by a path of cables with $\mu_{f,i}>0$ has the same centre in every realisation with radius~$\sqrt R$.
+\end{lemma}
+\begin{proof}
+On the affine space of all choices of points $c_i$, $w_f$ that satisfy (R2) and (R3) consider the function $q=\sum\mu_{f,i}|w_f-c_i|^2$. It is convex and quadratic, and (a), (b), (c) say that its derivative at the given realisation is~0. So its least value is $q=R$. A realisation with radius $r$ has $q\le r^2$, hence $r\ge\sqrt R$, and the given realisation has radius~$\sqrt R$.
+
+Another realisation with radius $\sqrt R$ has $q\le R$, so it is a minimum of $q$ as well. The difference of two minima of a convex quadratic function is a vector $(\delta c_i,\delta w_f)$ on which its quadratic part $\sum\mu_{f,i}|\delta w_f-\delta c_i|^2$ is~0. So $\delta w_f=\delta c_i$ for every cable with $\mu_{f,i}>0$. At a corner face $\delta w_f=0$. Along a path of such cables all the differences are~0.
+\end{proof}
+
+We call the cables with $\mu_{f,i}>0$ the cables \emph{with force}. To apply the lemma, take as unknowns the centres of the discs that have cables with force, the points $w_f$ of the faces that have such cables (two coordinates inside $T$, one on a side), the numbers $\mu_{f,i}$, and~$R$. The equations are
+\[
+|w_f-c_i|^2=R\ \text{ for the cables with force},\qquad\text{the conditions (a), (b), (c)},\qquad\sum\mu_{f,i}=1.
+\]
+There are as many equations as unknowns, and in the basis $e_1,e_2$ all coefficients are rational. The other faces and discs carry no force, and we only have to place them so that their cables are not longer than~$\sqrt R$. For most of them there is room to spare. The exception occurs for 12 discs, where two points on the sides are at distance exactly $\sqrt R$ from two centres although no force acts there. The next lemma deals with them.
+
+\begin{lemma}\label{lem:contact}
+Let a solution of the equations with all $\mu_{f,i}>0$ be given. Suppose that disc $j$ has exactly two cables with force, one to the corner $P_0$ and one to a point~$g$, and that disc $i$ has exactly two cables with force, one to $g$ and one to a point $h$ on a side line $X\in\{A,B\}$. Then the point $c_i-c_j$ lies on~$X$ and is at distance $\sqrt R$ from $c_i$ and from~$c_j$.
+\end{lemma}
+\begin{proof}
+If a disc has exactly two cables with force, then (a) says that two vectors of the same length $\sqrt R$, multiplied by positive numbers, add up to~0. So the vectors are opposite, and the centre is the midpoint of the two points at the other ends. As $P_0=0$, we get $g=2c_j$ and $h=2c_i-g=2(c_i-c_j)$. The line $X$ passes through $0$, so $c_i-c_j=h/2$ is on~$X$. Its distance from $c_i$ is $|c_j|=\sqrt R$, and its distance from $c_j$ is $|c_i-2c_j|=|c_i-g|=\sqrt R$.
+\end{proof}
+
+\section{Discs: the computation}\label{sec:comp}
+
+\begin{table}[ht]
+\centering
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+number of discs $n$ & 11 & 12 & 13 & 14\\
+\midrule
+types, $t_n$ & 48,336,171 & 373,537,388 & 2,931,682,810 & 23,317,105,140\\
+$r_0$ & 0.14106 & 0.13733 & 0.13267 & 0.12752\\
+types not excluded by Lemma~\ref{lem:dist} & 1,611 & 27,184 & 394,138 & 5,168,499\\
+the same up to the names of the sides & 311 & 4,750 & 66,661 & 865,543\\
+certificates for $\val>r_0$ & 310 & 4,749 & 66,660 & 865,542\\
+\midrule
+\emph{the last type}\\
+cables with force & 44 & 34 & 49 & 49\\
+equations & 91 & 75 & 103 & 103\\
+least $\mu_{f,i}$, more than & 0.00018 & 0.0034 & 0.00014 & 0.0021\\
+points without force, with room & 3 & 7 & 5 & 7\\
+points without force, Lemma~\ref{lem:contact} & 0 & 2 & 0 & 0\\
+discs without force & 0 & 1 & 0 & 1\\
+\bottomrule
+\end{tabular}
+\caption{The computation for 11 to 14 discs.}\label{tab:comp}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:disc}]
+Table~\ref{tab:comp} shows the numbers. Take $r_0$ from the table. Two programs list the types that Lemma~\ref{lem:dist} does not exclude for this $r_0$. Each of them meets exactly $t_n$ types, so by Lemma~\ref{lem:list} it misses none, and the two lists agree. All types in the list but one have a certificate for $\val(\T)>r_0$ by Lemma~\ref{lem:force}.
+
+\emph{The value.} For the last type, exact arithmetic shows that the system of Section~\ref{sec:exact} has exactly one solution within $10^{-30}$ of the decimals in the public files, that all $\mu_{f,i}$ are positive there, and that the points and the disc without force can be placed as Lemma~\ref{lem:exact} requires. So this type has the value $\sqrt R\le r_0$, and Proposition~\ref{prop:min} gives $r_n=\sqrt R$. This gives 28 decimals. For the last two decimals in the theorem, and as a separate check of all of them, the public files contain two rational numbers $r^-<r^+$ with $r^+-r^-=10^{-40}$. A certificate for the last type gives $r_n>r^-$. For $r_n\le r^+$ no types are needed: the files contain $n$ centres with rational coordinates, and it is checked directly that the discs of radius $r^+$ around them cover~$T$.
+
+\emph{The discs.} In the last type every disc that has a cable with force is joined to a corner face by cables with force. There are $n'$ such discs, with $n'=n$ for $n=11,13$ and $n'=n-1$ for $n=12,14$, and the solution puts them at $n'$ different points. Now let any covering of $T$ by $n$ discs of radius $r_n$ be given. For each $\rho$ with $r_n<\rho<r_0$ Lemma~\ref{lem:type} gives a realisation with radius $\rho$ of some type, and its centres are at distance less than $\rho-r_n$ from given ones. As $\rho<r_0$, this type is the last one, up to the names of the sides, that is, up to a symmetry of~$T$. Let $\rho$ tend to $r_n$. The realisations stay in a compact set, so along a sequence they converge to a realisation of the last type with radius $r_n$ in which all centres are among the given ones. By Lemma~\ref{lem:exact} its $n'$ discs with force are at the $n'$ points of the solution. So these $n'$ points are centres of given discs. For $n=11,13$ these are all of them. For $n=12,14$ one given disc remains. In the solution all conditions on the last disc and on the points in its faces hold with room, so this disc can be moved a little in every direction, and by Lemma~\ref{lem:cover} the discs still cover~$T$.
+\end{proof}
+
+\begin{table}[ht]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{cccc}
+\toprule
+11 discs & 12 discs & 13 discs & 14 discs\\
+\midrule
+\tabcentres
+\bottomrule
+\end{tabular}
+\caption{The centres of the fixed discs, rounded to six decimals. The triangle has the corners $(0,0)$, $(1,0)$, $(\frac12,\frac{\sqrt3}2)$. For 12 and 14 discs the loose disc is not listed; it can be placed at $(0.4522,\,0.2036)$ and at $(0.6158,\,0.2200)$.}\label{tab:centres}
+\end{table}
+
+\paragraph{Known cases.} The same programs were run for 1 to 10 discs, with $r_0$ slightly below the values in Table~\ref{tab:known}. Every type then has a certificate, as it must. So the known results for one to six, nine and ten discs are confirmed up to a small error, and so are the values for seven and eight.
+
+\section{Programs, and what has to be trusted}\label{sec:prog}
+
+The programs, the lists and the certificates are public:
+\begin{center}
+\url{https://github.com/SeverinVisionary/covered-triangles}
+\end{center}
+One command runs everything. Each step below has two programs that share no code. The kind of arithmetic is given at the end of each item.
+\begin{itemize}[nosep]\sloppy
+\item The maxima in Table~\ref{tab:maxima} and the coverings in Figure~\ref{fig:tri}: \texttt{check\_a.py}, which goes through all directions and positions, and \texttt{check\_b.cpp}, which builds up sets of points one point at a time. Integers.
+\item The lists of types: \texttt{lists\_a.cpp} and \texttt{lists\_b.cpp}. They choose holes and edges by different rules and apply Lemma~\ref{lem:dist} in different ways. Integers.
+\item The certificates: \texttt{certificates\_a.py} and \texttt{certificates\_b.cpp}, and for the long numbers in the certificate for $r_n>r^-$ the programs \texttt{certificates\_a.py} and \texttt{certificates\_c.py}. Integers; rational numbers in \texttt{certificates\_c.py}.
+\item The exact value and the fixed discs: \texttt{exact\_a.py}, with a contraction argument, and \texttt{exact\_b.py}, with the Krawczyk operator. Rational numbers in the first, intervals in the second.
+\item The coverings with radius $r^+$: \texttt{covering\_a.py}, which cuts out the cells $V_i$; and \texttt{covering\_b.py}, which looks at all points where the distance to the nearest centre can be largest. Rational numbers.
+\end{itemize}
+The certificates were found with floating-point programs, which need not be trusted. For 14 discs they take 380 megabytes; they are not stored, but made again on the reader's computer, in about a minute, and then checked like the others. A script plants errors in the files and in the programs, such as a missing type, a changed number or a lost branch of the search, and confirms that they are noticed.
+
+A reader who wants to rely on the theorems has to trust the written proofs above, Tutte's formula, and for each step one of its two programs. The proofs themselves have not been checked by a computer.
+
+
+
+\section*{How this proof was made}
+
+The arguments, the programs and this text were produced by large language models (Claude, by Anthropic), directed by the author, and reviewed by such models. At the time of writing no person has checked the proof. The programs are public so that others can do so.
+
+
+
+\begin{thebibliography}{99}\small\raggedright\setlength{\itemsep}{0pt}
+\bibitem{Fis} M. Fischetti, \emph{Optimal coverings of convex polygons by equal disks: a certified continuous $p$-center method, global uniqueness, and eleven resolved cases}, Zenodo, 2026, \url{https://doi.org/10.5281/zenodo.25508672}.
+\bibitem{FriC} E. Friedman, \emph{Circles covering triangles}, \url{https://erich-friedman.github.io/packing/circovtri/}, read on 26 December 2026.
+\bibitem{FriT} E. Friedman, \emph{Triangles covering triangles}, \url{https://erich-friedman.github.io/packing/tricovtri/}, read on 25 December 2026.
+\bibitem{Mel} J. B. M. Melissen, \emph{Loosest circle coverings of an equilateral triangle}, Math. Mag. \textbf{70} (1997), 118--124.
+\bibitem{MelT} J. B. M. Melissen, \emph{Packing and covering with circles}, Ph.D. thesis, University of Utrecht, 1997.
+\bibitem{MSHGT} J. B. M. Melissen, P. C. Schuur, A. Heppes, Z. G\'asp\'ar and T. Tarnai, \emph{New circle coverings of an equilateral triangle}, preprint BETA PR-21, Eindhoven University of Technology, 1997.
+\bibitem{Nur} K. J. Nurmela, \emph{Conjecturally optimal coverings of an equilateral triangle with up to 36 equal circles}, Experiment. Math. \textbf{9} (2000), 241--250.
+\bibitem{Soi} A. Soifer, \emph{Building a bridge III: from problems of mathematical Olympiads to open problems of mathematics}, Mathematics Competitions \textbf{23}(1) (2010), 27--38.
+\bibitem{Tut} W. T. Tutte, \emph{A census of planar triangulations}, Canad. J. Math. \textbf{14} (1962), 21--38.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,81 @@
+[ok, exit 0]
+A n=3 side 3/2 F=3: 7 weighted points, total 7, 12 directions, key maxima [2, 2, 2], any tile 4, 3 tiles hold at most 6 of 7: NO COVERING
+[ok, exit 0]
+A n=5 side 2/1 F=4: 3 weighted points, total 3, 12 directions, key maxima [0, 0, 0], any tile 1, 5 tiles hold at most 2 of 3: NO COVERING
+[ok, exit 0]
+A n=6 side 7/3 F=14: 45 weighted points, total 225, 72 directions, key maxima [24, 46, 24, 46, 46, 24], any tile 52, 6 tiles hold at most 210 of 225: NO COVERING
+[ok, exit 0]
+A n=6 side 7/3 F=14: 51 weighted points, total 315, 72 directions, key maxima [32, 66, 32, 66, 66, 32], any tile 78, 6 tiles hold at most 294 of 315: NO COVERING
+[ok, exit 0]
+A n=7 side 5/2 F=10: 45 weighted points, total 117, 36 directions, key maxima [12, 19, 12, 19, 19, 12], any tile 23, 7 tiles hold at most 116 of 117: NO COVERING
+[ok, exit 0]
+A covering n6: side 28/12, 6 unit tiles, 0 of 784 cells uncovered: COVERED
+A covering n7: side 20/8, 7 unit tiles, 0 of 400 cells uncovered: COVERED
+[ok, exit 1]
+A n=6 side 2333/1000 F=14: 45 weighted points, total 225, 72 directions, key maxima [64, 69, 64, 69, 69, 64], any tile 69, 6 tiles hold at most 399 of 225: proves nothing
+[ok, exit 1]
+A n=6 side 2333/1000 F=14: 51 weighted points, total 315, 72 directions, key maxima [80, 99, 80, 99, 99, 80], any tile 99, 6 tiles hold at most 537 of 315: proves nothing
+[ok, exit 1]
+A n=7 side 2499/1000 F=10: 45 weighted points, total 117, 36 directions, key maxima [29, 30, 29, 30, 30, 29], any tile 35, 7 tiles hold at most 212 of 117: proves nothing
+[ok, exit 1]
+A n=3 side 1499/1000 F=3: 7 weighted points, total 7, 12 directions, key maxima [5, 5, 5], any tile 5, 3 tiles hold at most 15 of 7: proves nothing
+[ok, exit 1]
+A n=7 side 7/3 F=14: 45 weighted points, total 225, 72 directions, key maxima [24, 46, 24, 46, 46, 24], any tile 52, 7 tiles hold at most 262 of 225: proves nothing
+[ok, exit 1]
+A n=8 side 5/2 F=10: 45 weighted points, total 117, 36 directions, key maxima [12, 19, 12, 19, 19, 12], any tile 23, 8 tiles hold at most 139 of 117: proves nothing
+[ok, exit 1]
+A n=4 side 3/2 F=3: 7 weighted points, total 7, 12 directions, key maxima [2, 2, 2], any tile 4, 4 tiles hold at most 10 of 7: proves nothing
+[ok, exit 0]
+B n=3 side 3/2 F=3: 7 weighted points, total 7, 12 orientations, 58 sets, key maxima [2, 2, 2], any tile 4, 3 tiles hold at most 6 of 7: NO COVERING
+[ok, exit 0]
+B n=5 side 2/1 F=4: 3 weighted points, total 3, 0 orientations, 6 sets, key maxima [0, 0, 0], any tile 1, 5 tiles hold at most 2 of 3: NO COVERING
+[ok, exit 0]
+B n=6 side 7/3 F=14: 45 weighted points, total 225, 120 orientations, 9692 sets, key maxima [24, 46, 24, 46, 46, 24], any tile 52, 6 tiles hold at most 210 of 225: NO COVERING
+[ok, exit 0]
+B n=6 side 7/3 F=14: 51 weighted points, total 315, 120 orientations, 23232 sets, key maxima [32, 66, 32, 66, 66, 32], any tile 78, 6 tiles hold at most 294 of 315: NO COVERING
+[ok, exit 0]
+B n=7 side 5/2 F=10: 45 weighted points, total 117, 54 orientations, 7251 sets, key maxima [12, 19, 12, 19, 19, 12], any tile 23, 7 tiles hold at most 116 of 117: NO COVERING
+[ok, exit 0]
+B covering n6: side 28/12, 6 unit tiles, uncovered area 0 of 784: COVERED
+B covering n7: side 20/8, 7 unit tiles, uncovered area 0 of 400: COVERED
+[ok, exit 1]
+B n=6 side 2333/1000 F=14: 45 weighted points, total 225, 126 orientations, 4035 sets, key maxima [64, 69, 64, 69, 69, 64], any tile 69, 6 tiles hold at most 399 of 225: proves nothing
+[ok, exit 1]
+B n=6 side 2333/1000 F=14: 51 weighted points, total 315, 126 orientations, 8083 sets, key maxima [80, 99, 80, 99, 99, 80], any tile 99, 6 tiles hold at most 537 of 315: proves nothing
+[ok, exit 1]
+B n=7 side 2499/1000 F=10: 45 weighted points, total 117, 60 orientations, 4521 sets, key maxima [29, 30, 29, 30, 30, 29], any tile 35, 7 tiles hold at most 212 of 117: proves nothing
+[ok, exit 1]
+B n=3 side 1499/1000 F=3: 7 weighted points, total 7, 18 orientations, 83 sets, key maxima [5, 5, 5], any tile 5, 3 tiles hold at most 15 of 7: proves nothing
+[ok, exit 1]
+B n=7 side 7/3 F=14: 45 weighted points, total 225, 120 orientations, 9692 sets, key maxima [24, 46, 24, 46, 46, 24], any tile 52, 7 tiles hold at most 262 of 225: proves nothing
+[ok, exit 1]
+B n=8 side 5/2 F=10: 45 weighted points, total 117, 54 orientations, 7251 sets, key maxima [12, 19, 12, 19, 19, 12], any tile 23, 8 tiles hold at most 139 of 117: proves nothing
+[ok, exit 1]
+B n=4 side 3/2 F=3: 7 weighted points, total 7, 12 orientations, 58 sets, key maxima [2, 2, 2], any tile 4, 4 tiles hold at most 10 of 7: proves nothing
+[ok, exit 1]
+A n=7 side 5/2 F=10: 45 weighted points, total 111, 36 directions, key maxima [12, 19, 12, 19, 19, 12], any tile 21, 7 tiles hold at most 114 of 111: proves nothing
+[ok, exit 1]
+A n=6 side 7/3 F=14: 6 weighted points, total 6, 12 directions, key maxima [1, 1, 1, 1, 1, 1], any tile 1, 6 tiles hold at most 6 of 6: proves nothing
+[ok, exit 1]
+A covering n6: side 28/12, 6 unit tiles, 16 of 784 cells uncovered: NOT covered
+A covering n7: side 20/8, 7 unit tiles, 0 of 400 cells uncovered: COVERED
+[ok, exit 1]
+A covering n6: side 28/12, 6 unit tiles, 0 of 784 cells uncovered: COVERED
+A covering n7: side 20/8, 7 unit tiles, 15 of 400 cells uncovered: NOT covered
+[ok, exit 1]
+A covering n6: side 29/12, 6 unit tiles, 57 of 841 cells uncovered: NOT covered
+A covering n7: side 21/8, 7 unit tiles, 41 of 441 cells uncovered: NOT covered
+[ok, exit 1]
+B n=7 side 5/2 F=10: 45 weighted points, total 111, 54 orientations, 9673 sets, key maxima [12, 19, 12, 19, 19, 12], any tile 21, 7 tiles hold at most 114 of 111: proves nothing
+[ok, exit 1]
+B n=6 side 7/3 F=14: 6 weighted points, total 6, 0 orientations, 12 sets, key maxima [1, 1, 1, 1, 1, 1], any tile 1, 6 tiles hold at most 6 of 6: proves nothing
+[ok, exit 1]
+B covering n6: side 28/12, 6 unit tiles, uncovered area 16 of 784: NOT covered
+B covering n7: side 20/8, 7 unit tiles, uncovered area 0 of 400: COVERED
+[ok, exit 1]
+B covering n6: side 28/12, 6 unit tiles, uncovered area 0 of 784: COVERED
+B covering n7: side 20/8, 7 unit tiles, uncovered area 15 of 400: NOT covered
+[ok, exit 1]
+B covering n6: side 29/12, 6 unit tiles, uncovered area 57 of 841: NOT covered
+B covering n7: side 21/8, 7 unit tiles, uncovered area 41 of 441: NOT covered
+TRIANGLES: ALL AS EXPECTED: 36 runs

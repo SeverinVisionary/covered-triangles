@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "How Big a Triangle Can You Cover?: complete proof and programs"
+message: "If you use this work, please cite it as below."
+type: dataset
+version: "1.0"
+authors:
+  - given-names: Hanyu
+    family-names: Yang
+    orcid: "https://orcid.org/0009-0005-0419-4070"
+abstract: >-
+  The largest equilateral triangles that can be covered by 6 and 7 unit triangles (sides 7/3 and 5/2) and by 11, 12, 13 and 14 unit discs. The arguments, the programs and the text were produced by large language models (Claude, by Anthropic), directed by the author, and reviewed by such models. No person has checked the proof. It has not been peer reviewed.
+keywords:
+  - covering problems
+  - equilateral triangle
+  - discs
+  - computer-assisted proof
+license:
+  - CC-BY-4.0
+  - MIT

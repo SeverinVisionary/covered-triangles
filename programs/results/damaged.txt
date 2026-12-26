@@ -1,0 +1,53 @@
+program a, nothing damaged: accepted
+program a, one type without certificate: caught
+program a, one certificate twice: caught
+program a, one force changed by 1: caught
+program a, all forces 0: caught
+program a, certificates of two types exchanged: caught
+program a, one letter of a word changed: caught
+program a, radius above the known covering of 8: caught
+program b, nothing damaged: accepted
+program b, one type without certificate: caught
+program b, one certificate twice: caught
+program b, one force changed by 1: caught
+program b, all forces 0: caught
+program b, certificates of two types exchanged: caught
+program b, one letter of a word changed: caught
+program b, radius above the known covering of 8: caught
+program a, three types with certificates only for a smaller radius: caught
+program c, nothing damaged: accepted
+program c, one force changed by 1: caught
+one type missing in one of the two lists: caught
+lists_a with a lost branch: caught
+lists_b with a lost branch: caught
+lists_b that allows some double edges: caught
+distance to a side taken as 1 instead of sqrt(3)/2 (9 discs): caught
+11 discs, exact_a, one multiplier with the wrong sign: caught
+11 discs, exact_a, one coordinate cut to 18 decimals: caught
+11 discs, exact_b, one multiplier with the wrong sign: caught
+11 discs, exact_b, one coordinate cut to 18 decimals: caught
+11 discs, covering claimed for the lower end of the interval: caught
+11 discs, lower bound claimed at the upper end of the interval: caught
+12 discs, exact_a, one multiplier with the wrong sign: caught
+12 discs, exact_a, one coordinate cut to 18 decimals: caught
+12 discs, exact_a, loose disc put too far away: caught
+12 discs, exact_b, one multiplier with the wrong sign: caught
+12 discs, exact_b, one coordinate cut to 18 decimals: caught
+12 discs, exact_b, loose disc put too far away: caught
+12 discs, covering claimed for the lower end of the interval: caught
+12 discs, lower bound claimed at the upper end of the interval: caught
+13 discs, exact_a, one multiplier with the wrong sign: caught
+13 discs, exact_a, one coordinate cut to 18 decimals: caught
+13 discs, exact_b, one multiplier with the wrong sign: caught
+13 discs, exact_b, one coordinate cut to 18 decimals: caught
+13 discs, covering claimed for the lower end of the interval: caught
+13 discs, lower bound claimed at the upper end of the interval: caught
+14 discs, exact_a, one multiplier with the wrong sign: caught
+14 discs, exact_a, one coordinate cut to 18 decimals: caught
+14 discs, exact_a, loose disc put too far away: caught
+14 discs, exact_b, one multiplier with the wrong sign: caught
+14 discs, exact_b, one coordinate cut to 18 decimals: caught
+14 discs, exact_b, loose disc put too far away: caught
+14 discs, covering claimed for the lower end of the interval: caught
+14 discs, lower bound claimed at the upper end of the interval: caught
+DAMAGED FILES: ALL AS EXPECTED
